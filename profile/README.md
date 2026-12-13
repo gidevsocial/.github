@@ -1,7 +1,5 @@
-# gidev
+**A social network for developers.**
 
-Uma rede social para desenvolvedores.
+Post code, request reviews, follow builds, and chat with other devs.
 
-Poste código, peça review, acompanhe builds e converse com outros devs.
-
-Feita por um brasileiro.
+Made by a Brazilian.
